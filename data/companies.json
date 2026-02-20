@@ -1,0 +1,231 @@
+[
+  {
+    "id": "nebula-ai",
+    "name": "Nebula AI",
+    "domain": "nebula-ai.com",
+    "shortDesc": "Generative AI infrastructure for enterprise scalable data processing and analytics.",
+    "industry": ["Artificial Intelligence", "SaaS"],
+    "fundingStage": "Series A",
+    "lastRaised": { "amount": "$12.5M", "date": "Oct 2023" },
+    "employees": 72,
+    "founded": 2021,
+    "location": "San Francisco, CA",
+    "valuation": "$95M",
+    "totalRaised": "$17M",
+    "badge": "Trending",
+    "logoColor": "bg-indigo-600",
+    "logoInitial": "N",
+    "overview": "Nebula AI is building the next generation of generative AI infrastructure, enabling enterprises to process, analyze and generate insights from massive datasets at scale. Their core platform provides real-time model serving, fine-tuning pipelines, and observability tools that reduce ML engineering overhead by up to 60%.\n\nTheir flagship product, NebulaPlatform v2, is currently deployed at 30+ Fortune 500 companies and processes over 2 billion tokens daily. A recent partnership with Google Cloud positions them as a preferred AI infrastructure vendor.",
+    "techStack": ["PyTorch", "Kubernetes", "CUDA", "gRPC", "Kafka"],
+    "team": [
+      { "name": "Aria Patel", "role": "Co-Founder & CEO", "former": "Google DeepMind", "avatar": "" },
+      { "name": "Marcus Lee", "role": "CTO", "former": "OpenAI", "avatar": "" },
+      { "name": "Sophie Kim", "role": "Head of ML", "former": "Anthropic", "avatar": "" }
+    ],
+    "signals": [
+      { "date": "Nov 15, 2023", "title": "New Hire: VP of Sales", "desc": "James Thornton joined from Datadog to scale enterprise go-to-market.", "type": "Talent Signal" },
+      { "date": "Oct 01, 2023", "title": "Series A Closed", "desc": "Raised $12.5M led by Accel Partners with participation from Y Combinator.", "type": "Funding Signal" },
+      { "date": "Sep 20, 2023", "title": "Google Cloud Partnership", "desc": "Named preferred AI infrastructure partner on Google Cloud Marketplace.", "type": "Partnership Signal" }
+    ],
+    "similarCompanies": ["finflow", "curegen"]
+  },
+  {
+    "id": "finflow",
+    "name": "FinFlow",
+    "domain": "finflow.io",
+    "shortDesc": "Automated financial reconciliation platform for global marketplaces.",
+    "industry": ["Fintech", "B2B"],
+    "fundingStage": "Seed",
+    "lastRaised": { "amount": "$3.2M", "date": "Jan 2024" },
+    "employees": 18,
+    "founded": 2022,
+    "location": "London, UK",
+    "valuation": "$22M",
+    "totalRaised": "$3.2M",
+    "badge": null,
+    "logoColor": "bg-emerald-600",
+    "logoInitial": "F",
+    "overview": "FinFlow automates complex multi-currency financial reconciliation for global marketplaces, reducing manual accounting work by 80%. Their AI-powered engine handles FX conversions, tax calculations, and cross-border payment matching in real time.\n\nThe platform currently serves 150+ marketplace clients across 40 countries. FinFlow recently launched support for BNPL reconciliation, opening a significant new market vertical.",
+    "techStack": ["Python", "PostgreSQL", "Plaid API", "Stripe", "dbt"],
+    "team": [
+      { "name": "Oliver Hughes", "role": "Co-Founder & CEO", "former": "Revolut", "avatar": "" },
+      { "name": "Priya Sharma", "role": "CTO", "former": "Monzo", "avatar": "" }
+    ],
+    "signals": [
+      { "date": "Jan 20, 2024", "title": "Seed Round Closed", "desc": "Raised $3.2M from Balderton Capital and a16z seed fund.", "type": "Funding Signal" },
+      { "date": "Dec 10, 2023", "title": "BNPL Module Launch", "desc": "Launched buy-now-pay-later reconciliation module after 6 months of private beta.", "type": "Product Signal" }
+    ],
+    "similarCompanies": ["nebula-ai", "vortex-data"]
+  },
+  {
+    "id": "curegen",
+    "name": "CureGen",
+    "domain": "curegen.bio",
+    "shortDesc": "CRISPR-based gene editing therapies for rare diseases.",
+    "industry": ["Biotech", "Health"],
+    "fundingStage": "Series B",
+    "lastRaised": { "amount": "$45M", "date": "Dec 2023" },
+    "employees": 145,
+    "founded": 2019,
+    "location": "Boston, MA",
+    "valuation": "$380M",
+    "totalRaised": "$75M",
+    "badge": null,
+    "logoColor": "bg-orange-500",
+    "logoInitial": "C",
+    "overview": "CureGen is developing next-generation CRISPR therapies targeting rare monogenic diseases. Their proprietary delivery system achieves 10x higher in-vivo efficiency compared to conventional LNP approaches, enabling treatments for diseases previously considered undruggable.\n\nPhase II clinical trials for their lead asset CG-101 (targeting a rare liver disorder) showed 85% reduction in disease biomarkers. FDA Fast Track designation was granted in Q3 2023.",
+    "techStack": ["CRISPR-Cas9", "LNP Delivery", "Bioinformatics", "Python", "R"],
+    "team": [
+      { "name": "Dr. Rachel Chen", "role": "Founder & CEO", "former": "Broad Institute", "avatar": "" },
+      { "name": "Prof. Alan Moore", "role": "CSO", "former": "MIT", "avatar": "" },
+      { "name": "Ingrid Bauer", "role": "CMO", "former": "Novartis", "avatar": "" }
+    ],
+    "signals": [
+      { "date": "Dec 05, 2023", "title": "Series B Closed", "desc": "Raised $45M led by ARCH Venture Partners and GV (Google Ventures).", "type": "Funding Signal" },
+      { "date": "Oct 15, 2023", "title": "FDA Fast Track Designation", "desc": "CG-101 received FDA Fast Track designation for rare hepatic disease.", "type": "Regulatory Signal" },
+      { "date": "Aug 01, 2023", "title": "Phase II Trial Results", "desc": "CG-101 Phase II showed 85% reduction in disease biomarkers with clean safety profile.", "type": "Clinical Signal" }
+    ],
+    "similarCompanies": ["ecostruct", "nebula-ai"]
+  },
+  {
+    "id": "vortex-data",
+    "name": "Vortex Data",
+    "domain": "vortexdata.io",
+    "shortDesc": "Real-time data streaming platform for IoT devices at the edge.",
+    "industry": ["Data", "IoT"],
+    "fundingStage": "Pre-Seed",
+    "lastRaised": { "amount": "$850K", "date": "Feb 2024" },
+    "employees": 8,
+    "founded": 2023,
+    "location": "Austin, TX",
+    "valuation": "$8M",
+    "totalRaised": "$850K",
+    "badge": "Hot",
+    "logoColor": "bg-pink-500",
+    "logoInitial": "V",
+    "overview": "Vortex Data provides a real-time data streaming infrastructure optimized for resource-constrained IoT devices. Their lightweight agent runs on sub-$5 microcontrollers and transmits telemetry to any cloud provider with sub-100ms latency.\n\nEarly traction is strong with 50+ enterprises in pilot including Siemens and Bosch. The team comes from Confluent and AWS IoT teams with deep expertise in distributed systems.",
+    "techStack": ["Rust", "MQTT", "Apache Kafka", "WebAssembly", "InfluxDB"],
+    "team": [
+      { "name": "Jake Torres", "role": "Co-Founder & CEO", "former": "Confluent", "avatar": "" },
+      { "name": "Mei Zhang", "role": "Co-Founder & CTO", "former": "AWS IoT", "avatar": "" }
+    ],
+    "signals": [
+      { "date": "Feb 15, 2024", "title": "Pre-Seed Raised", "desc": "Raised $850K from Pioneer Fund and Garage Capital angels.", "type": "Funding Signal" },
+      { "date": "Jan 10, 2024", "title": "Siemens Pilot Started", "desc": "Signed pilot agreement with Siemens Smart Factory division.", "type": "Partnership Signal" }
+    ],
+    "similarCompanies": ["finflow", "ecostruct"]
+  },
+  {
+    "id": "ecostruct",
+    "name": "EcoStruct",
+    "domain": "ecostruct.com",
+    "shortDesc": "Sustainable building materials derived from industrial carbon capture.",
+    "industry": ["CleanTech", "Manufacturing"],
+    "fundingStage": "Series A",
+    "lastRaised": { "amount": "$18M", "date": "Nov 2023" },
+    "employees": 89,
+    "founded": 2020,
+    "location": "Amsterdam, NL",
+    "valuation": "$120M",
+    "totalRaised": "$25M",
+    "badge": null,
+    "logoColor": "bg-teal-500",
+    "logoInitial": "E",
+    "overview": "EcoStruct converts industrial CO₂ emissions into high-performance concrete alternatives, achieving carbon-negative construction materials. Their process uses proprietary mineralization technology that stores 1 ton of CO₂ for every 2 tons of material produced.\n\nThey supply to 3 major European construction groups and recently signed a €40M supply agreement with the Dutch Ministry of Infrastructure. The company is on track to sequester 100,000 tons of CO₂ by end of 2025.",
+    "techStack": ["Process Chemistry", "IoT Sensors", "Python", "SAP ERP", "Carbon MRV"],
+    "team": [
+      { "name": "Lena Müller", "role": "Co-Founder & CEO", "former": "BASF", "avatar": "" },
+      { "name": "Tom van Dijk", "role": "CTO", "former": "TU Delft", "avatar": "" }
+    ],
+    "signals": [
+      { "date": "Nov 20, 2023", "title": "Series A Closed", "desc": "Raised $18M led by Breakthrough Energy Ventures with Temasek participation.", "type": "Funding Signal" },
+      { "date": "Oct 05, 2023", "title": "€40M Supply Deal", "desc": "Signed multi-year supply agreement with Dutch Ministry of Infrastructure.", "type": "Partnership Signal" },
+      { "date": "Sep 01, 2023", "title": "Patent Granted", "desc": "EP-4421789: 'Catalytic CO2 mineralization for structural concrete applications'.", "type": "IP Signal" }
+    ],
+    "similarCompanies": ["curegen", "vortex-data"]
+  },
+  {
+    "id": "scout-health",
+    "name": "ScoutHealth",
+    "domain": "scouthealth.ai",
+    "shortDesc": "AI-powered patient intake and clinical documentation for outpatient clinics.",
+    "industry": ["HealthTech", "AI"],
+    "fundingStage": "Seed",
+    "lastRaised": { "amount": "$5.5M", "date": "Mar 2024" },
+    "employees": 24,
+    "founded": 2022,
+    "location": "Chicago, IL",
+    "valuation": "$35M",
+    "totalRaised": "$5.5M",
+    "badge": null,
+    "logoColor": "bg-red-500",
+    "logoInitial": "S",
+    "overview": "ScoutHealth reduces physician burnout by automating patient intake, clinical note generation, and prior authorization workflows. Their ambient AI listens to patient-physician conversations and generates structured clinical notes with CPT/ICD-10 coding in real time.\n\nDeployed across 200+ outpatient clinics, ScoutHealth saves physicians an average of 2.5 hours per day. HIPAA compliant and SOC 2 Type II certified.",
+    "techStack": ["Whisper ASR", "GPT-4 fine-tuned", "FHIR API", "React", "Node.js"],
+    "team": [
+      { "name": "Dr. Aisha Johnson", "role": "Co-Founder & CEO", "former": "Epic Systems", "avatar": "" },
+      { "name": "Raj Patel", "role": "CTO", "former": "Nuance", "avatar": "" }
+    ],
+    "signals": [
+      { "date": "Mar 10, 2024", "title": "Seed Round Closed", "desc": "Raised $5.5M from General Catalyst and Pear VC.", "type": "Funding Signal" },
+      { "date": "Feb 01, 2024", "title": "SOC 2 Type II Certified", "desc": "Achieved SOC 2 Type II certification, enabling enterprise sales in regulated markets.", "type": "Compliance Signal" }
+    ],
+    "similarCompanies": ["curegen", "nebula-ai"]
+  },
+  {
+    "id": "growthbase",
+    "name": "GrowthBase",
+    "domain": "growthbase.com",
+    "shortDesc": "Product-led growth analytics platform for B2B SaaS companies.",
+    "industry": ["SaaS", "Analytics"],
+    "fundingStage": "Series A",
+    "lastRaised": { "amount": "$9M", "date": "Aug 2023" },
+    "employees": 41,
+    "founded": 2021,
+    "location": "New York, NY",
+    "valuation": "$60M",
+    "totalRaised": "$11.5M",
+    "badge": null,
+    "logoColor": "bg-violet-600",
+    "logoInitial": "G",
+    "overview": "GrowthBase gives B2B SaaS companies a unified view of product usage, trial conversion, and expansion revenue signals. Unlike traditional BI tools, GrowthBase is purpose-built for PLG motions with pre-built playbooks for trial-to-paid conversion and churn reduction.\n\nThe platform integrates with Segment, Mixpanel, Salesforce, and HubSpot in under 30 minutes. 120+ SaaS companies including Notion competitors use GrowthBase to drive revenue from product usage data.",
+    "techStack": ["ClickHouse", "dbt", "React", "Python", "Temporal"],
+    "team": [
+      { "name": "Carlos Rivera", "role": "Founder & CEO", "former": "Amplitude", "avatar": "" },
+      { "name": "Nina Kovacs", "role": "VP Engineering", "former": "Segment", "avatar": "" }
+    ],
+    "signals": [
+      { "date": "Aug 25, 2023", "title": "Series A Closed", "desc": "Raised $9M from Sequoia Scouts and Bessemer Venture Partners.", "type": "Funding Signal" },
+      { "date": "Jul 12, 2023", "title": "Salesforce Integration Launch", "desc": "Native Salesforce AppExchange listing brings bi-directional sync for revenue teams.", "type": "Product Signal" }
+    ],
+    "similarCompanies": ["nebula-ai", "finflow"]
+  },
+  {
+    "id": "quantum-mesh",
+    "name": "QuantumMesh",
+    "domain": "quantummesh.io",
+    "shortDesc": "Post-quantum encryption middleware for enterprise API infrastructure.",
+    "industry": ["Cybersecurity", "B2B"],
+    "fundingStage": "Pre-Seed",
+    "lastRaised": { "amount": "$1.2M", "date": "Dec 2023" },
+    "employees": 6,
+    "founded": 2023,
+    "location": "Berlin, DE",
+    "valuation": "$12M",
+    "totalRaised": "$1.2M",
+    "badge": "Trending",
+    "logoColor": "bg-cyan-600",
+    "logoInitial": "Q",
+    "overview": "QuantumMesh provides drop-in post-quantum cryptography middleware that protects enterprise APIs from quantum computing-era threats. NIST PQC standard compliant, it requires zero code changes to existing API gateways.\n\nFounded by ex-CERN and NSA researchers, QuantumMesh is positioned to benefit from upcoming EU Cyber Resilience Act mandates requiring quantum-safe encryption by 2026.",
+    "techStack": ["Rust", "CRYSTALS-Kyber", "gRPC", "Envoy Proxy", "HSM"],
+    "team": [
+      { "name": "Dr. Felix Weber", "role": "Co-Founder & CEO", "former": "CERN", "avatar": "" },
+      { "name": "Anna Petrova", "role": "Co-Founder & CTO", "former": "NSA Research", "avatar": "" }
+    ],
+    "signals": [
+      { "date": "Dec 20, 2023", "title": "Pre-Seed Raised", "desc": "Raised $1.2M from Cyber Future Fund and NATO Innovation Fund.", "type": "Funding Signal" },
+      { "date": "Nov 15, 2023", "title": "NIST Standard Compliance", "desc": "First middleware certified compliant with NIST FIPS 203, 204, 205 PQC standards.", "type": "Compliance Signal" }
+    ],
+    "similarCompanies": ["vortex-data", "finflow"]
+  }
+]
